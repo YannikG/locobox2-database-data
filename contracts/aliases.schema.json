@@ -12,7 +12,7 @@
     },
     "aliases": {
       "type": "object",
-      "description": "Kanonischer Wert als Schlüssel, reine Schreibvarianten als Liste. Nur Schreibvarianten derselben Firma, keine verschiedenen Gesellschaften.",
+      "description": "Kanonischer Wert als Schlüssel, alle Varianten, die auf diesen Wert vereinheitlicht werden, als Liste. Nie zwei verschiedene Gesellschaften oder Baureihen zusammenlegen.",
       "additionalProperties": {
         "type": "array",
         "items": {
