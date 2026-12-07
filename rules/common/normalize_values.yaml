@@ -1,0 +1,121 @@
+# Deterministische Vereinheitlichung von Schreibweisen (Bahngesellschaften, Epochen).
+# Exakte Treffer über when.equals, Ersatz über then.set.
+rules:
+  - id: common-operator-csd
+    when:
+      field: model.operator
+      equals: "ČSD"
+    then:
+      set: "CSD"
+
+  - id: common-operator-hector-rail
+    when:
+      field: model.operator
+      equals: "Hectorrail"
+    then:
+      set: "Hector Rail"
+
+  - id: common-operator-kpev
+    when:
+      field: model.operator
+      equals: "K.P.E.V."
+    then:
+      set: "KPEV"
+
+  - id: common-operator-lineas
+    when:
+      field: model.operator
+      equals: "LINEAS"
+    then:
+      set: "Lineas"
+
+  - id: common-operator-petrom
+    when:
+      field: model.operator
+      equals: "Petraom"
+    then:
+      set: "Petrom"
+
+  - id: common-operator-oebb
+    when:
+      field: model.operator
+      equals: "OeBB"
+    then:
+      set: "ÖBB"
+
+  - id: common-operator-gysev
+    when:
+      field: model.operator
+      equals: "GYSEV"
+    then:
+      set: "GySEV"
+
+  - id: common-operator-tx-logistik
+    when:
+      field: model.operator
+      equals: "TX-Logistik"
+    then:
+      set: "TX Logistik"
+
+  - id: common-operator-colas-rail
+    when:
+      field: model.operator
+      equals: "COLAS RAIL"
+    then:
+      set: "Colas Rail"
+
+  - id: common-operator-serfer
+    when:
+      field: model.operator
+      equals: "SERFER"
+    then:
+      set: "SerFer"
+
+  - id: common-operator-mav
+    when:
+      field: model.operator
+      equals: "MÁV"
+    then:
+      set: "MAV"
+
+  - id: common-operator-rhein-cargo
+    when:
+      field: model.operator
+      equals: "Rhein Cargo"
+    then:
+      set: "RheinCargo"
+
+  - id: common-operator-southern-pacific
+    when:
+      field: model.operator
+      equals: "SP (Southern Pacific)"
+    then:
+      set: "Southern Pacific"
+
+  - id: common-era-ii-iii
+    when:
+      field: model.era
+      equals: "II+III"
+    then:
+      set: "II-III"
+
+  - id: common-era-iii-iv
+    when:
+      field: model.era
+      equals: "III+IV"
+    then:
+      set: "III-IV"
+
+  - id: common-era-iv-v
+    when:
+      field: model.era
+      equals: "IV+V"
+    then:
+      set: "IV-V"
+
+  - id: common-era-i-ii
+    when:
+      field: model.era
+      equals: "I+II"
+    then:
+      set: "I-II"
