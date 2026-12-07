@@ -11,8 +11,8 @@
   "model": {
     "country": "FR",
     "operator": "SNCF",
-    "type": "230 F 607",
-    "number": null,
+    "type": "230 F",
+    "number": "607",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

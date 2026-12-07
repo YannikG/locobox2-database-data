@@ -8,8 +8,8 @@
   "model": {
     "country": "FR",
     "operator": "SNCF",
-    "type": "141.R.1244",
-    "number": null,
+    "type": "141 R",
+    "number": "1244",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

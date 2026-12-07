@@ -8,8 +8,8 @@
   "model": {
     "country": "NL",
     "operator": "ERS",
-    "type": "ES 64 F4-206",
-    "number": null,
+    "type": "ES 64 F4",
+    "number": "206",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

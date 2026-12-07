@@ -11,8 +11,8 @@
   "model": {
     "country": "CS",
     "operator": "CSD",
-    "type": "T 679.1266",
-    "number": null,
+    "type": "T 679.1",
+    "number": "1266",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

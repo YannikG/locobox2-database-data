@@ -11,8 +11,8 @@
   "model": {
     "country": "IT",
     "operator": "Mercitalia Rail",
-    "type": "E 412 013",
-    "number": null,
+    "type": "E 412",
+    "number": "013",
     "livery": null,
     "scale": "H0",
     "electricSystem": "DC-Digital",

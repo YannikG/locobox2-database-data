@@ -8,8 +8,8 @@
   "model": {
     "country": "DE",
     "operator": "MRCE",
-    "type": "91 80 6182 560-3",
-    "number": null,
+    "type": "BR 182",
+    "number": "182 560-3",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",
