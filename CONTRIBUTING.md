@@ -19,6 +19,7 @@ Nach `npm ci` setzt das Skript **`prepare`** [Husky](https://typicode.github.io/
 - IDs und Slugs nur in Kleinbuchstaben mit Bindestrichen.
 - Pflichtfelder: `manufacturer`, `articleNumber`, `releaseDate`, `uvp`, `model`.
 - Im Objekt `model` sind zwingend `scale`, `electricSystem` und `era` gesetzt.
+- `model.type` folgt `docs/model-type-naming.md` (z. B. `BR 193`, `Rh 1116`, `Serie 1700`, `Re 460`).
 - Features unter `model.features` als Liste, z. B. `Analog`, `Digital`, `Sound`.
 - Lüp als `model.luepMm` in Millimetern; Mindestradius als `model.minRadiusMm`.
 - Optional: `model.decoderInterface`, `model.variantGroup`, `model.couplerSystem`, `identifiers.ean`.
