@@ -27,6 +27,8 @@ import re
 import sys
 from pathlib import Path
 
+from type_naming import canon_by_country
+
 _CLASS_WORD = re.compile(
     r"(?:lokomotive|lokomotiven|triebwagen|triebwagenzug|triebzug|schnelltriebwagen|"
     r"kleinlokomotive|rangierlokomotive|doppellokomotive|lok|hochgeschwindigkeitszug)\b",
@@ -149,12 +151,14 @@ def main() -> int:
                 nt = alt
         elif nt is None and t.endswith("."):
             nt = t.rstrip(". ")
+        if nt:
+            nt = canon_by_country(nt, m.get("country"), m.get("operator"))
         if nt and nt != t:
             print(f"{p}\ttype {t!r} -> {nt!r}")
             changed += 1
             if args.apply:
                 m["type"] = nt
-        ns = norm_series(m.get("type") or "")
+        ns = canon_by_country(norm_series(m.get("type") or ""), m.get("country"), m.get("operator"))
         if ns != (m.get("type") or ""):
             print(f"{p}\ttype {m.get('type')!r} -> {ns!r}")
             changed += 1

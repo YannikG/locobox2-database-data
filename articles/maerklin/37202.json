@@ -11,8 +11,8 @@
   "model": {
     "country": "CH",
     "operator": "SBB",
-    "type": "Serie Am 840",
-    "number": null,
+    "type": "Am 840",
+    "number": "003-8",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

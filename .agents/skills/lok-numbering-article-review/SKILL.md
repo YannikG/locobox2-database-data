@@ -15,6 +15,10 @@ disable-model-invocation: true
 
 # Loknummerierung: Parsing, Split, Plausibilität (zwei Phasen)
 
+## Namenskonvention für model.type
+
+Die Schreibweise von `model.type` ist in [docs/model-type-naming.md](../../../docs/model-type-naming.md) festgelegt (Präfix je Bahn, Beispiele, Quellen, offene Fälle). Review, Autofix-Skripte, `config/aliases/types.json` und `rules/common/normalize_values.yaml` müssen damit übereinstimmen. Bei Widerspruch gilt das Dokument. Das gemeinsame Modul `scripts/type_naming.py` setzt die länderabhängigen Fälle um.
+
 ## Hauptziel
 
 1. **Parsen und splitten:** Aus `model.type` (und bei Bedarf `description`, `source.url`, `model.number`) Baureihe/Reihe vs laufende Nummer ableiten.
@@ -70,7 +74,7 @@ Alle Hilfsskripte zu diesem Skill liegen im Repo unter **`.agents/skills/lok-num
 - **`autofill_categories_from_piko_url.py`** — analog für PIKO-Shop-URLs (gleiche Parent-Regel Triebwagen vs. Lok; **kein** Ersatz für Typ-/Nummer-Review).
 - **`autofix_piko_shop_type.py`** — bereinigt PIKO-Shop-Reste in **`model.type`** (Sound-, Skalenpräfix, GTW/Re 4/4, …); Allowlist im Skript, Referenz [internal/wiki-piko-shop-parsing.md](internal/wiki-piko-shop-parsing.md).
 - **`autofix_trix_shop_import.py`** — Trix- **und Märklin**-Produktdatenbank-Titel (`Dampflokomotive Baureihe …` → `BR …`; generische H1 → Typ aus Vorbild), Betriebsnummer aus Beschreibung, Livery aus Anführungszeichen, Kategorie Dampf/Diesel/Elektro, DR+DDR-Kontext `DE`→`DD`. Details: [internal/wiki-maerklin-shop-parsing.md](internal/wiki-maerklin-shop-parsing.md).
-- **`autofix_trix_review.py`** — Review-Regeln für Trix-/Märklin-PDP-Typen (`BR EP 3/6` → `EP 3/6`, `Reihe RAm TEE I 501` → `RAm TEE I 501`, Klammerzusätze, `Rh` ausserhalb NL → `Reihe`, Split `BR 01 150`); Referenz [internal/wiki-trix-shop-parsing.md](internal/wiki-trix-shop-parsing.md).
+- **`autofix_trix_review.py`** — Review-Regeln für Trix-/Märklin-PDP-Typen (`BR EP 3/6` → `EP 3/6`, `Reihe RAm TEE I 501` → `RAm TEE I 501`, Klammerzusätze, ÖBB `Reihe`/`BR` → `Rh`, NL `Rh` → `Serie`, Split `BR 01 150`); Referenz [internal/wiki-trix-shop-parsing.md](internal/wiki-trix-shop-parsing.md).
 - **`autofix_ree_shop_import.py`** — REE Modèles Shop: SNCF ``BB``/``CC`` Serie vs. Laufnummer (auch wenn ``number`` noch Präfix trägt), Pacific ``231 K/G`` / ``141 D``, Moyse/040 DE/RGP-Kurztypen, Operator/Epoche/`dampflokomotive` aus Text; Referenz [reference-sncf-type-number.md](reference-sncf-type-number.md).
 - **`autofix_lsmodels_shop_import.py`** — LS Models PrestaShop: langer H1 → `type`/`number`/`livery` (HLE, BB/CC, X####, AGC, Vectron, Apm/Bpm), Operator/Land aus Titel, Kategorien Triebwagen/Wagen; Referenz [internal/wiki-lsmodels-shop-parsing.md](internal/wiki-lsmodels-shop-parsing.md).
 - **`autofix_model_country.py`** — setzt **`model.country`**, wenn **`null`** und der Fall zur **Skill-Allowlist** (K.P.E.V., Südbahn+AT-Kontext), zur **Operator→ISO-Map** im Skript (u. a. DB, ČSD als **CS**, VSM, GTS Rail, SBW, Balkan **CFR**→**RO**, **BDZ**→**BG**, **ŽFBH**→**BA**) oder zur **konservativen DR-Epochen-Heuristik** (``IV`` → **DD**, reine **I–III** → **DE**) passt; **Privatbahn**-Livery-Anker: [internal/wiki-privatbahn-livery-anker.md](internal/wiki-privatbahn-livery-anker.md).
@@ -178,7 +182,7 @@ Zusätzlich zu den allgemeinen Feldern pro Datei gegen [internal/wiki-piko-shop-
 - **`Sound-` / `inkl.`** noch in `model.type`?
 - **Skalenpräfix** (`N `, …) im Typ?
 - **GTW 2/6:** Livery ≠ «Stadler» wenn THURBO/HLB/StB im Titel?
-- **`Rh` + `number`:** NL-Klasse, kein Split-Finding?
+- **NL-Klasse** (`Serie 1100` + `number`): kein Split-Finding; `Rh`/`Reihe`/nackte Zahl bei NL als Finding (Schreibweise nach Namenskonvention)
 - **`electricSystem` null** bei N-Artikeln (PIKO ohne `Stromsystem:`-Zeile)?
 - **`operator` «Privatbahn»** ohne `country` → Livery-Anker-Tabelle?
 - **Parser-Artefakte** in Nebenfeldern (z. B. unrealistisches `minRadiusMm`) → Finding, kein Nummern-Split
@@ -191,7 +195,7 @@ Gegen [internal/wiki-maerklin-shop-parsing.md](internal/wiki-maerklin-shop-parsi
 - **`type`/`description` = `Suchen`** → kaputter Fetch (Suchseite), Katalog-Nachzug nötig?
 - **`uvp.amount` 0** → Katalog-Preisindex nachziehen (Formate je Jahr unterschiedlich)?
 - **Operator `Unbekannt`**, obwohl Vorbild `( NS )` / EVU-Name trägt?
-- **`Rh`** nur bei NL/NS; ÖBB/SBB `Reihe`/`Re` nicht als Rh lassen
+- **Typ-Schreibweise** nach der Namenskonvention: ÖBB `Rh 2016`, NL `Serie 1700`, SBB `Re 460` (kein Präfix); `Rh` nie in `Reihe` umschreiben
 - Autofix zuerst: `autofix_trix_shop_import.py` (Scope `articles/maerklin` oder `articles/trix`)
 - Trix zusätzlich: [internal/wiki-trix-shop-parsing.md](internal/wiki-trix-shop-parsing.md); danach `autofix_trix_review.py` (Scope `articles/trix`)
 

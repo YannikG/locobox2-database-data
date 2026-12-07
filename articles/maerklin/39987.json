@@ -8,7 +8,7 @@
   "model": {
     "country": "DE",
     "operator": "DB",
-    "type": "Schienenbus mit Steuerwagen.",
+    "type": "Schienenbus mit Steuerwagen",
     "number": null,
     "livery": null,
     "scale": "H0",

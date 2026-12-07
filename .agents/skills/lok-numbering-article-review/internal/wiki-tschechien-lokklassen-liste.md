@@ -27,7 +27,7 @@ Komprimiertes Review-Wissen für Shop-Titel ohne Punkte («**T4782059**») und m
 | Rolle | Dieselelektrische Universallok (ČKD Praha), Bo'Bo'; Personenzug (**T 478.1**, Dampfheizung) vs. Güterzugvariante (**T 478.2**, Ballast statt Heizkessel) |
 | Historische Nummern | **T 478.1001–1239** (230 Stück); **T 478.2001–2082** (82 Stück) |
 | Shop-Kompakt | «**T4782059**» / «**T 478.2059**» = Reihe **T 478.2**, Laufblock **2059** (im Band 2001–2082) |
-| Locobox-Split | `type` **`Rh T 478.1`** bzw. **`Rh T 478.2`** (oder ohne `Rh`), `number` = **vierstelliger** Block nach dem Punkt (**1001–1239** bzw. **2001–2082**), z. B. T4782059 → **`2059`**. Nicht nur die letzten drei Ziffern (`059`) |
+| Locobox-Split | `type` **`T 478.1`** bzw. **`T 478.2`**, `number` = **vierstelliger** Block nach dem Punkt (**1001–1239** bzw. **2001–2082**), z. B. T4782059 → **`2059`**. Nicht nur die letzten drei Ziffern (`059`) |
 | EDV ab ca. **1988** | **T 478.1** → **751** (Inventar 001–239); **T 478.2** → **752** (001–082); modernisierte Heizungs-Umbauten oft **749** |
 | Spitznamen | «Bardotka», «Zamračená» / «Finstergesicht» → eher Erkennung im Text, nicht zwingend `livery` |
 | Provenienz | https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_T_478.1 |
@@ -38,7 +38,7 @@ Komprimiertes Review-Wissen für Shop-Titel ohne Punkte («**T4782059**») und m
 |-------|------------------|
 | Rolle | Nachfolger-Universallok mit markanten Führerstandsfenstern; 408 Stück |
 | Historische Nummern | **T 478.3001–3408** |
-| Shop-Kompakt | «**T4783098**» / «**T 478.33098**» → `type` **`Rh T 478.3`**, `number` **`3098`** (vierstellig, inkl. führender **3**) |
+| Shop-Kompakt | «**T4783098**» / «**T 478.33098**» → `type` **`T 478.3`**, `number` **`3098`** (vierstellig, inkl. führender **3**) |
 | EDV ab ca. **1988** | **753**; modernisiert mit el. Heizung oft **750** (ZSSK/ČD); spätere Umbauten **755**, **753.6/753.7**, SK **756/757** nur bei klarem Text |
 | Spitznamen | «Taucherbrille», «Brejlovec» / «Brillenschlange» |
 | Provenienz | https://de.wikipedia.org/wiki/%C4%8CSD-Baureihe_T_478.3 |
@@ -47,7 +47,7 @@ Komprimiertes Review-Wissen für Shop-Titel ohne Punkte («**T4782059**») und m
 
 - **T 478.1 vs. .2 vs. .3:** andere Nummernbänder und Optik; Shop-Ziffer nach dem Punkt (**1***/**2***/**3***) entscheidet die Unterreihe.
 - **EDV 751/752/753 vs. Kryšpín:** gleiche Familie, andere Epoche/Beschriftung → `type` an Epoche anpassen.
-- **Vierstellige `number`:** bei `Rh T 478.n` immer den **vollen** Block nach dem Punkt behalten (`2059`, `3098`), nicht auf `059`/`098` kürzen.
+- **Vierstellige `number`:** bei `T 478.n` immer den **vollen** Block nach dem Punkt behalten (`2059`, `3098`), nicht auf `059`/`098` kürzen.
 
 ## ČSD M 152.0 (810) und Beiwagen Blm (010)
 
@@ -62,7 +62,7 @@ Komprimiertes Review-Wissen für Shop-Sets «Dieseltriebwagen M 152.0 mit Beiwag
 | Spitzname (DE) | «Brotbüchse» (eckiger Wagenkasten) |
 | Prototypen | **1973** als **M 151.0001/0002**, **1974** wegen Achslast auf **M 152.0001/0002** umgezeichnet |
 | Serie | ab **1975** (mehrere Bauserien bis ca. **1982**); ČSD-Bestand grob **M 152.0001–0678** plus **2** Breitspurwagen |
-| Historische Nummer | Schreibweisen **M 152.0xxx** / **M152.0xxx**; Locobox-Split: `type` **`Rh M 152.0`** (oder **`M 152.0`**), `number` = **vierstellige** Laufnummer (**0001–0678**), z. B. M 152.0047 → **`0047`** |
+| Historische Nummer | Schreibweisen **M 152.0xxx** / **M152.0xxx**; Locobox-Split: `type` **`M 152.0`**, `number` = **vierstellige** Laufnummer (**0001–0678**), z. B. M 152.0047 → **`0047`** |
 | EDV ab ca. **1988** | Reihe **810**: Inventar **810 001–678** entspricht den alten Laufnummern; Breitspur **M 152.5001/5002** → **810.8** / **810 801/802** |
 | Nachfolger | Aufteilung **ČD** / **ŽSR→ZSSK**; Export-nahe Bauart **MÁV Bzmot** (Ungarn) |
 | Kategorien | **`triebwagen`**, **`dieseltriebwagen`** (nicht `lokomotive`) |
@@ -85,7 +85,7 @@ Komprimiertes Review-Wissen für Shop-Sets «Dieseltriebwagen M 152.0 mit Beiwag
 
 Shop-PDPs bündeln oft **einen** Motorwagen + **einen** Beiwagen unter **einer** Art.-Nr. Locobox modelliert **zwei** Fahrzeuge:
 
-1. Motorwagen-Datei = Shop-SKU (`articleNumber` z. B. `70373`): `Rh M 152.0` + Laufnummer, Kategorien Triebwagen, `setNumber` = dieselbe SKU.
+1. Motorwagen-Datei = Shop-SKU (`articleNumber` z. B. `70373`): `M 152.0` + Laufnummer, Kategorien Triebwagen, `setNumber` = dieselbe SKU.
 2. Beiwagen-Datei = **`{sku}-blm`** (z. B. `70373-blm.json`): `Blm` + Beiwagen-Nummer, Kategorie `wagen`, `setNumber` = Shop-SKU, `source.url` darf auf die Set-PDP zeigen, `notes` = Beiwagen-Teil.
 
 **Nicht** Auto-Fix: Beiwagen-Gattung und -Nummer im Motorwagen-`type` belassen («… mit Beiwagen Blm …»). Analog/Digital/AC-Schwestern derselben Set-Familie gleich behandeln.
@@ -104,8 +104,8 @@ Shop-PDPs bündeln oft **einen** Motorwagen + **einen** Beiwagen unter **einer**
 ## Split `type` / `number`
 
 - Häufig «**363 129-4**»-Muster: dreistellige BR + Nummer mit Prüfziffer → Standard-Split.
-- **M 152.0xxx** → `Rh M 152.0` / `xxxx` (vier Stellen, führende Nullen behalten).
-- **T 478.nxxx** / Shop **T478nxxx** (ohne Punkte) → `Rh T 478.n` / `nxxx` (vier Stellen; siehe Abschnitt T 478.1/.2/.3).
+- **M 152.0xxx** → `M 152.0` / `xxxx` (vier Stellen, führende Nullen behalten).
+- **T 478.nxxx** / Shop **T478nxxx** (ohne Punkte) → `T 478.n` / `nxxx` (vier Stellen; siehe Abschnitt T 478.1/.2/.3).
 - **Blm 24-29 xxx** (Epoche IV) → `Blm` / `xxx` (Inventar 000–909); nicht fälschlich als **010**-Inventar der ČD-Neunummerierung lesen.
 
 ## Review-Hinweis

@@ -8,8 +8,8 @@
   "model": {
     "country": "DE",
     "operator": "DR",
-    "type": "BR V 140 001",
-    "number": null,
+    "type": "BR V 140",
+    "number": "001",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

@@ -29,7 +29,7 @@ Kontext **Български държавни железници** (**BDZ** / **
 
 ## Split `type` / `number`
 
-- «**Reihe 46**» + EVN → `type` **`Reihe 46`** oder **`46`**, Lauf-/EVN-Teil in `number`.
+- «**Reihe 46**» + EVN → `type` **`Reihe 46`** (bleibt offen, siehe [Namenskonvention](../../../../docs/model-type-naming.md)), Lauf-/EVN-Teil in `number`.
 - «**EA 3000**» / «**86 018**» → `type` **`EA-3000`**, `number` **`86 018`** (oder vollständige EVN), wenn eindeutig.
 - Dummy-/Antriebslos-Hinweis → kurz in `livery` oder `notes`, nicht den Typ verwässern.
 

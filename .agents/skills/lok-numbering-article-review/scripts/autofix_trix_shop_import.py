@@ -116,9 +116,8 @@ def _normalize_type(raw: str) -> tuple[str, Optional[str]]:
     m = _REIHE.match(t)
     if m:
         rest = _class_rest(m.group(1).strip())
-        # NL-Konvention: kurze Ziffernreihen als Rh (1, 11, 240), nicht ÖBB 2016.
-        if re.fullmatch(r"\d{1,3}", rest):
-            return f"Rh {rest}", quoted
+        # Shop-Schreibweise bleiben lassen; AT (Rh) und NL (Serie) setzt autofix_trix_review
+        # nach Land (docs/model-type-naming.md).
         return f"Reihe {rest}", quoted
 
     m = _TYP.match(t)

@@ -11,8 +11,8 @@
   "model": {
     "country": "SE",
     "operator": "BJ",
-    "type": "Reihe Da",
-    "number": null,
+    "type": "Da",
+    "number": "896",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",

@@ -11,9 +11,9 @@
   "model": {
     "country": "NL",
     "operator": "Privatbahn",
-    "type": "2200 Strukton",
+    "type": "Serie 2200",
     "number": null,
-    "livery": null,
+    "livery": "Strukton",
     "scale": "N",
     "electricSystem": "DC-Analog",
     "decoderInterface": "NEM 658 PluX12",

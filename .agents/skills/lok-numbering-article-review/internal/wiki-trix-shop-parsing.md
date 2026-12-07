@@ -26,7 +26,7 @@ PDP-Abschnitt «Veröffentlichungen» (`<span class="block"> - Neuheiten 2003</s
 | `Baureihe E 10.12` wird zu `BR E 10` | Parser brach an Dezimalpunkten ab; behoben (Punkt nur vor Leerraum/Ende). |
 | `BR EP 3/6`, `BR SVT 04`, `BR Köf II`, `BR ET 91`, `BR EB 3200` | `BR` entfällt vor Länderbahn-/Sondergattungen (`EP 3/6`, `SVT 04`, `Köf II`, `ET 91`, `EB 3200`). |
 | `Reihe RAm TEE I 501`, `Serie RAe TEE II`, `Reihe Dm3` | Reihe/Serie/Bauart/Gattung vor Buchstaben-Bezeichnungen entfällt; rein numerisch (`Reihe 2016`, `Serie 1200`) bleibt. |
-| `Rh 638` bei ÖBB | `Rh` nur bei NL; sonst `Reihe`. |
+| `Reihe 638` / `BR 694` bei ÖBB, `Rh 1700` bei NL | ÖBB wird `Rh 638`, NL wird `Serie 1700`; `Rh` bleibt sonst unverändert ([Namenskonvention](../../../../docs/model-type-naming.md)). |
 | `Be 6/8III` | `Be 6/8 III`. |
 | `Dampftriebwagen Bauart Kittel CidT` | `Kittel CidT`. |
 | `BR 01 150` / `BR V 140 001` ohne Nummer | Split in `BR 01` + `150`. |

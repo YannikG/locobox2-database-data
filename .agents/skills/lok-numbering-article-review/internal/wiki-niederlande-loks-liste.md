@@ -22,6 +22,10 @@ Gesamtübersicht **Lokomotiv- und Triebwagenbaureihen der Niederländischen Eise
 - **Diesel:** **2200**, **6400**, historisch **2400**-Umfeld.
 - **Triebzüge:** **ICM/Koploper**, **VIRM**, **SLT**, **DDZ**, **FLIRT 3**; Güter-NL eher Lok.
 
+## Schreibweise von `type`
+
+NL-Klassen heissen `Serie 1700` (niederländisch «serie», Märklin «Serie»), unabhängig vom Betreiber. `Rh 1700`, `Reihe 1700` und die nackte Zahl werden zu `Serie 1700`; «NS 1700» ist nicht erlaubt, weil die Seite Betreiber und Typ nebeneinander zeigt. Deutsche Plattformen (`BR 186`, `BR 193`) behalten `BR`. Details: [Namenskonvention](../../../../docs/model-type-naming.md).
+
 ## Split `type` / `number`
 
 - Niederländische Schreibweise oft «**193 759**» oder «**1736**» nur BR: wie üblich BR in `type`, Nummer in `number`, wenn EVN-Teil vorhanden.

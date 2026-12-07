@@ -384,7 +384,7 @@ rules:
       field: model.type
       equals: "BR S499.1"
     then:
-      set: "BR S 499.1"
+      set: "S 499.1"
 
   - id: common-type-desiro
     when:
@@ -538,14 +538,14 @@ rules:
       field: model.type
       equals: "Reihe EG 2 x 2/2"
     then:
-      set: "Reihe EG 2x2/2"
+      set: "EG 2x2/2"
 
   - id: common-type-serie-130tb
     when:
       field: model.type
       equals: "Serie 130TB"
     then:
-      set: "Serie 130 TB"
+      set: "130 TB"
 
   - id: common-type-reihe-4-4-ii
     when:
@@ -671,7 +671,7 @@ rules:
       field: model.type
       equals: "Reihe Rc3"
     then:
-      set: "Reihe Rc 3"
+      set: "Rc 3"
 
   - id: common-type-henschel-dhg-500
     when:
@@ -741,7 +741,7 @@ rules:
       field: model.type
       equals: "Reihe Dm3"
     then:
-      set: "Reihe Dm 3"
+      set: "Dm 3"
 
   - id: common-type-reihe-6400
     when:
@@ -816,9 +816,9 @@ rules:
   - id: common-type-my-1100
     when:
       field: model.type
-      equals: "MY 1100"
+      equals: "My 1100"
     then:
-      set: "My 1100"
+      set: "MY 1100"
 
   - id: common-type-rh-482
     when:
@@ -847,3 +847,24 @@ rules:
       equals: "ES64U2"
     then:
       set: "ES 64 U2"
+
+  - id: common-type-reihe-rc-3
+    when:
+      field: model.type
+      equals: "Reihe Rc 3"
+    then:
+      set: "Rc 3"
+
+  - id: common-type-reihe-my-1100
+    when:
+      field: model.type
+      equals: "Reihe MY 1100"
+    then:
+      set: "MY 1100"
+
+  - id: common-type-strip-prefix-fraction
+    when:
+      field: model.type
+      match: "^(?:Reihe|Serie|Gattung|Bauart) (?=[A-Z][A-Za-z]{0,3} ?\\d+/\\d)"
+    then:
+      replace: ""

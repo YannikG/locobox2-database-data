@@ -23,18 +23,18 @@ PIKO-Shop-Titel und die in `description` eingebetteten Attributzeilen sind **Mar
 | **`187 002 TX Logistik Railpool`** (UIC ohne **`BR`**) | Shop-Titel ohne Baureihenpräfix | Split: `type` **`BR 187`**, `number` **`002`**, `livery` **`TX Logistik Railpool`**; Regel **`piko_uic_br`** in `autofix_piko_shop_type.py` |
 | **`D.141 1019`** / **`D.145 2004`** / **`D.141.1023`** | FS-Baureihe + Betriebsnummer | Split: `type` `D.141` / `D.145`, `number` Ziffernblock; Regeln **`piko_fs_d_num`** / **`piko_fs_d_dot`** |
 | **`Vectron E.191 EVM Rail`** / **`Vectron EB 3200`** | Marketing «Vectron» + Klasse | `type` **`E.191`** + Livery **`EVM Rail`**, bzw. `type` **`EB 3200`** |
-| **`EN 57 PKP IV`**, **`ET 21 PKPC`**, **`EU43 PR`**, **`Serie 52 SNCB`** | Operator/Epoche noch im Typ | auf Baureihe kürzen (`EN 57`, `ET 21`, `EU43`, `Serie 52`) |
+| **`EN 57 PKP IV`**, **`ET 21 PKPC`**, **`EU43 PR`**, **`Serie 52 SNCB`** | Operator/Epoche noch im Typ | auf Baureihe kürzen (`EN 57`, `ET 21`, `EU43`, `Serie 52`; SNCB bleibt offen, siehe Namenskonvention) |
 | **`Start-Set mit Bettung … Taurus/SM42/G7/…`** | Startset-Marketingtitel | `type` auf bekannte Lokbezeichnung (z. B. **`1216`**, **`SM42`**); Set-Inhalt nicht als Livery |
 | Livery **`… + 3 Güterwagen`**, **`mit 2 …wagen`**, **`VI, 3-tlg`**, **`ICE 4 … Klimaschützer`** | Setlänge/Epoche/Sondername vermischt | Livery bereinigen oder löschen; Sonderlack **`Klimaschützer`** beibehalten |
 
-## Niederlande: `Rh` + Ziffernblock
+## Niederlande: Serie + Ziffernblock
 
 PIKO N-Importe für NS-Loks liefern oft:
 
-- `model.type`: **`Rh`**
+- `model.type`: **`Rh`** (Rohimport)
 - `model.number`: **`1100`**, **`1200`**, **`2200`**, …
 
-Das ist **kein Split-Fehler**: **Rh** = Klassenpräfix (Niederlande), Ziffernblock = **Baureihen-/Klassennummer**, keine UIC-Betriebsnummer. **Nicht** in Pass 1 als «type zu kurz» oder «Rh only» bemängeln, wenn `number` gesetzt ist und Beschreibung/URL `Rh 1100` o. ä. bestätigen.
+Das ist ein Split-Fehler des Imports: Der Ziffernblock ist die **Klassennummer**, keine UIC-Betriebsnummer. Locobox schreibt NL-Klassen als `Serie 1100` ([Namenskonvention](../../../../docs/model-type-naming.md)); `Rh 1100`, `Reihe 1100` und die nackte Zahl sind Findings (Autofix: Regel `piko_nl_class` und `autofix_trix_review.py`).
 
 ## Sets und Triebzüge (Kurzverweis)
 
@@ -53,4 +53,4 @@ Sound / Gleichstrom / Wechselstrom am gleichen Modell: [field-parsing-model.md](
 
 ## Provenienz
 
-Aus Locobox-Review **PIKO Neuheiten 2024** (`piko-neuheiten-2024`): wiederkehrende Shop-Titel, N-Skala ohne `Stromsystem:`-Zeile, GTW/Stadler/THURBO-Fälle, NL-Rh-Konvention.
+Aus Locobox-Review **PIKO Neuheiten 2024** (`piko-neuheiten-2024`): wiederkehrende Shop-Titel, N-Skala ohne `Stromsystem:`-Zeile, GTW/Stadler/THURBO-Fälle, NL-Serie-Konvention.
