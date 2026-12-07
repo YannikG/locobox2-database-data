@@ -7,6 +7,7 @@ Diese Schemata sind die verbindliche Schnittstelle zwischen dem öffentlichen Da
 - `article.schema.json` – einzelne Artikeldateien.
 - `taxonomy-item.schema.json` – Kategorien, Tags, Massstab, Stromsystem.
 - `manufacturer.schema.json` – optionale Hersteller-Metadaten pro Datei.
+- `aliases.schema.json` – Schreibvarianten je Wert (`config/aliases/`).
 
 ## Designregeln
 

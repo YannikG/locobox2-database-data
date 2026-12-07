@@ -4,10 +4,7 @@
   "manufacturer": "Roco",
   "articleNumber": "79384",
   "releaseDate": "Herbst 2025",
-  "uvp": {
-    "amount": 0.0,
-    "currency": "EUR"
-  },
+  "uvp": null,
   "model": {
     "country": "PL",
     "operator": "PKP",

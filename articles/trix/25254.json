@@ -16,7 +16,7 @@
     "livery": null,
     "scale": "H0",
     "electricSystem": "DC-Digital",
-    "era": "IV+V",
+    "era": "IV-V",
     "luepMm": 223.0,
     "minRadiusMm": 360.0
   },

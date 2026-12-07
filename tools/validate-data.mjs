@@ -1,5 +1,6 @@
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
+import fg from "fast-glob";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import {
@@ -196,10 +197,12 @@ async function main() {
   const articleSchema = await readJson("contracts/article.schema.json");
   const taxonomyItemSchema = await readJson("contracts/taxonomy-item.schema.json");
   const manufacturerSchema = await readJson("contracts/manufacturer.schema.json");
+  const aliasesSchema = await readJson("contracts/aliases.schema.json");
 
   const validateArticle = ajv.compile(articleSchema);
   const validateTaxonomyItem = ajv.compile(taxonomyItemSchema);
   const validateManufacturer = ajv.compile(manufacturerSchema);
+  const validateAliases = ajv.compile(aliasesSchema);
 
   let allowedSourceHosts;
   try {
@@ -249,6 +252,16 @@ async function main() {
     if (!valid) {
       fail(`Manufacturer config validation failed for ${config._filePath}`);
       for (const err of validateManufacturer.errors ?? []) {
+        fail(`  ${err.instancePath} ${err.message}`);
+      }
+    }
+  }
+
+  for (const aliasFile of await fg("config/aliases/*.json", { dot: false })) {
+    const aliasPayload = await readJson(aliasFile);
+    if (!validateAliases(aliasPayload)) {
+      fail(`Alias config validation failed for ${aliasFile}`);
+      for (const err of validateAliases.errors ?? []) {
         fail(`  ${err.instancePath} ${err.message}`);
       }
     }

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "aliases": {
+    "CSD": ["ČSD"],
+    "Colas Rail": ["COLAS RAIL"],
+    "GySEV": ["GYSEV"],
+    "Hector Rail": ["Hectorrail"],
+    "KPEV": ["K.P.E.V."],
+    "Lineas": ["LINEAS"],
+    "MAV": ["MÁV"],
+    "Petrom": ["Petraom"],
+    "RheinCargo": ["Rhein Cargo"],
+    "SerFer": ["SERFER"],
+    "Southern Pacific": ["SP (Southern Pacific)"],
+    "TX Logistik": ["TX-Logistik"],
+    "ÖBB": ["OeBB"]
+  }
+}

@@ -4,10 +4,7 @@
   "manufacturer": "Roco",
   "articleNumber": "7110023",
   "releaseDate": "Herbst 2025",
-  "uvp": {
-    "amount": 0.0,
-    "currency": "EUR"
-  },
+  "uvp": null,
   "model": {
     "country": "DD",
     "operator": "DR",
