@@ -4,10 +4,7 @@
   "manufacturer": "Roco",
   "articleNumber": "7300058",
   "releaseDate": "Herbst 2025",
-  "uvp": {
-    "amount": 0.0,
-    "currency": "EUR"
-  },
+  "uvp": null,
   "model": {
     "country": "AT",
     "operator": "SBW",
