@@ -38,6 +38,8 @@ KI darf genutzt werden. Vor dem PR Fakten prüfen und in `source.url` belegen.
 
 Optional: `config/manufacturers/{slug}.json` (Logo, Website, Beschreibung, Wikipedia-Link).
 
+Optional `displayName` zeigt den Herstellernamen mit korrekter Schreibweise an (z. B. «Märklin»). `name` bleibt unverändert; die Zuordnung zu Artikeln läuft über `slug`.
+
 ## Taxonomie-Dateien
 
 Je Eintrag eine Datei mit `description`:
