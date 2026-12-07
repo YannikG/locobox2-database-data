@@ -9,9 +9,9 @@
     "currency": "EUR"
   },
   "model": {
-    "country": "DE",
-    "operator": "Unbekannt",
-    "type": "Reihe 1600",
+    "country": "NL",
+    "operator": "EETC",
+    "type": "Serie 1600",
     "number": "1619",
     "livery": null,
     "scale": "H0",
