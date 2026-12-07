@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://database.locobox.ch/schemas/aliases.schema.json",
+  "title": "Locobox Alias Map",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "aliases"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "aliases": {
+      "type": "object",
+      "description": "Kanonischer Wert als Schlüssel, reine Schreibvarianten als Liste. Nur Schreibvarianten derselben Firma, keine verschiedenen Gesellschaften.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      }
+    }
+  }
+}

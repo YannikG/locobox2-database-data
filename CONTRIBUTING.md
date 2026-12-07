@@ -40,6 +40,8 @@ Optional: `config/manufacturers/{slug}.json` (Logo, Website, Beschreibung, Wikip
 
 Optional `displayName` zeigt den Herstellernamen mit korrekter Schreibweise an (z. B. «Märklin»). `name` bleibt unverändert; die Zuordnung zu Artikeln läuft über `slug`.
 
+`config/aliases/{feld}.json` listet kanonische Werte mit reinen Schreibvarianten (z. B. `operators.json`), nur für dieselbe Firma.
+
 ## Taxonomie-Dateien
 
 Je Eintrag eine Datei mit `description`:
