@@ -24,7 +24,7 @@ Separate Tabellen für geplante Reihen (z. B. Coradia Stream, KISS-Varianten, Mi
 
 ## Review-Hinweis
 
-- **Rh** = **Reihe**. Locobox: `model.type` = **`Rh 1216`** (Präfix + Reihennummer), `model.number` = Laufnummer/Prüfziffer (z. B. `017-4`) oder `null`.
+- **Rh** ist die Abkürzung von **Reihe**; echte Quellen schreiben «Reihe 1216». Locobox-Konvention: `model.type` = **`Rh 1216`** (Präfix + Reihennummer, siehe [Namenskonvention](../../../../docs/model-type-naming.md)); `Reihe 1216` und `BR 1216` sind Findings, auch bei ÖBB-Klassen im Ausland (ČD, PKP), `model.number` = Laufnummer/Prüfziffer (z. B. `017-4`) oder `null`.
 - **Falsch:** `type` nur `Rh` und Reihe in `number` (häufiger PIKO-Import); oder nackte `1216` ohne `Rh`.
 - Shop-Titel «1116 195-9» ohne Rh → trotzdem `type` **`Rh 1116`**, `number` **`195-9`**, wenn Operator ÖBB/AT klar ist.
 - Keine Baureihe erzwingen: wenn Nummer unbekannt, **unklar**.

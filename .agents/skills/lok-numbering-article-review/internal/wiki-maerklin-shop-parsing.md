@@ -16,7 +16,7 @@ Komprimiertes Wissen für **Loknummerierung und Plausibilität** nach Import aus
 | `( NS )` mit Spaces in Klammern | Operator-Code | Parser: `\(\s*OP\s*\)`; sonst Finding |
 | `type` / `description` = `Suchen` | Fetch hat Suchseite statt PDP geliefert | HTML verwerfen, aus Katalogtext nachziehen oder erneut fetch |
 | Langer Marketing-H1 ohne Baureihe | z. B. «US-Güterzug-Dampflokomotive mit Öl-Schlepptender» | Klasse aus Vorbild (`Class 3900`, `Challenger` → Livery) |
-| `Rh` + kurze Ziffern | nur **NL/NS**; ÖBB `Reihe 2016` nicht als Rh | Autofix: Rh nur bei 1–3 Ziffern und NL-Kontext |
+| `Reihe 2016`, `Reihe 1600` | Shop-Schreibweise je Land | ÖBB `Rh 2016`, NL `Serie 1600` (siehe [Namenskonvention](../../../../docs/model-type-naming.md)); Autofix `autofix_trix_review.py` / `autofix_maerklin_shop_import.py` setzen nach `country` |
 | Anführungszeichen `„…“` / `"…"` im Vorbild | Spitzname / Werbefolierung | nach `model.livery`, nicht im Typ lassen |
 
 ## Katalog-Preisindex (UVP)

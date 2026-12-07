@@ -11,7 +11,8 @@ Läuft **nach** ``autofix_trix_shop_import.py`` und ``autofix_maerklin_shop_impo
   ``BR Köf II`` → ``Köf II``).
 - ``Bauart``/``Reihe``/``Serie``/``Gattung`` vor Buchstaben-Bezeichnungen entfernen
   (``Reihe RAm TEE I 501`` → ``RAm TEE I``, ``Serie RAe TEE II`` → ``RAe TEE II``); rein numerische
-  Reihen («Reihe 2016», «Serie 1200») bleiben.
+  Reihen («Reihe 2016», «Serie 1200») bleiben in ``clean_type`` stehen; danach setzt ``type_naming``
+  sie nach Land (AT ``Rh 2016``, NL ``Serie 1200``).
 - Klammerzusatz «(ex Baureihe 52)», «(frühere BR 94.5-17)» im Typ entfernen.
 - Typ «BR 01 150» / «BR V 140 001» mit ``number`` null → Typ «BR 01» / «BR V 140», Nummer «150» / «001».
 - «Reihe/BR 1116» (AT, ÖBB) → «Rh 1116»; «Rh/Reihe 1700» (NL) → «Serie 1700»; «Be 6/8III» → «Be 6/8 III»; «BR VT»/«BR ICM» → ohne BR.
