@@ -8,8 +8,8 @@
   "model": {
     "country": "CZ",
     "operator": "CSD",
-    "type": "T679.1294",
-    "number": null,
+    "type": "T 679.1",
+    "number": "1294",
     "livery": null,
     "scale": "H0",
     "electricSystem": "DC-Digital",

@@ -8,8 +8,8 @@
   "model": {
     "country": "PL",
     "operator": "PKP Cargo",
-    "type": "EU46-523",
-    "number": null,
+    "type": "EU46",
+    "number": "523",
     "livery": null,
     "scale": "H0",
     "electricSystem": "DC-Digital",

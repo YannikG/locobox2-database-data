@@ -11,8 +11,8 @@
   "model": {
     "country": "IT",
     "operator": "FS",
-    "type": "D.145.2030",
-    "number": null,
+    "type": "D.145",
+    "number": "2030",
     "livery": null,
     "scale": "H0",
     "electricSystem": "DC-Analog",

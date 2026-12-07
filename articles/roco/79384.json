@@ -8,8 +8,8 @@
   "model": {
     "country": "PL",
     "operator": "PKP",
-    "type": "Ok1-360",
-    "number": null,
+    "type": "Ok1",
+    "number": "360",
     "livery": null,
     "scale": "H0",
     "electricSystem": "AC-Digital",
