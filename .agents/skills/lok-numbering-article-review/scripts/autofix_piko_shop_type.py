@@ -445,7 +445,8 @@ def propose_fix(article: Article) -> Optional[Fix]:
     m = re.fullmatch(r"(\d{4})(?:\s+(.+))?", clean)
     if m and (model.get("country") or "") in ("NL", "BE", "LU"):
         liv = _pick_livery(article, m.group(2))
-        return ("piko_nl_class", m.group(1), None, liv, None)
+        cls = f"Serie {m.group(1)}" if model.get("country") in ("NL", "LU") else m.group(1)
+        return ("piko_nl_class", cls, None, liv, None)
 
     # G 1206 / SM42 + Miet-Lackierer
     m = re.fullmatch(r"G (\d{4})(?:\s+(.+))?", clean, re.I)

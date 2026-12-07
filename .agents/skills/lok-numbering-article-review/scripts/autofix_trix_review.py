@@ -14,7 +14,7 @@ Läuft **nach** ``autofix_trix_shop_import.py`` und ``autofix_maerklin_shop_impo
   Reihen («Reihe 2016», «Serie 1200») bleiben.
 - Klammerzusatz «(ex Baureihe 52)», «(frühere BR 94.5-17)» im Typ entfernen.
 - Typ «BR 01 150» / «BR V 140 001» mit ``number`` null → Typ «BR 01» / «BR V 140», Nummer «150» / «001».
-- «Rh 638» außerhalb NL → «Reihe 638»; «Be 6/8III» → «Be 6/8 III»; «BR VT»/«BR ICM» → ohne BR.
+- «Reihe/BR 1116» (AT, ÖBB) → «Rh 1116»; «Rh/Reihe 1700» (NL) → «Serie 1700»; «Be 6/8III» → «Be 6/8 III»; «BR VT»/«BR ICM» → ohne BR.
 - «bis» in Nummernbereichen → Bindestrich («DE 1001 bis 1003» → «DE 1001-1003»).
 
 Usage::
@@ -29,6 +29,8 @@ import json
 import re
 import sys
 from pathlib import Path
+
+from type_naming import canon_by_country
 
 
 def clean_type(t: str) -> str:
@@ -69,9 +71,8 @@ def main(argv: list[str]) -> int:
         m = d.get("model", {})
         t = m.get("type") or ""
         nt = clean_type(t)
-        if nt.startswith("Rh ") and m.get("country") != "NL":
-            nt = "Reihe " + nt[3:]
-        sm = re.fullmatch(r"((?:BR|Reihe) (?:[A-Z] )?\d{2,3}) (\d{3})", nt)
+        nt = canon_by_country(nt, m.get("country"), m.get("operator"))
+        sm = re.fullmatch(r"((?:BR|Reihe|Rh|Serie) (?:[A-Z] )?\d{2,3}) (\d{3})", nt)
         if sm and not m.get("number"):
             nt = sm.group(1)
             print(f"{p}\tnumber None -> {sm.group(2)!r}")
