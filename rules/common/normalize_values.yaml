@@ -119,3 +119,731 @@ rules:
       equals: "I+II"
     then:
       set: "I-II"
+
+  - id: common-type-193
+    when:
+      field: model.type
+      equals: "193"
+    then:
+      set: "BR 193"
+
+  - id: common-type-rh-1100
+    when:
+      field: model.type
+      equals: "Rh 1100"
+    then:
+      set: "Serie 1100"
+
+  - id: common-type-38
+    when:
+      field: model.type
+      equals: "38"
+    then:
+      set: "BR 38"
+
+  - id: common-type-1116
+    when:
+      field: model.type
+      equals: "1116"
+    then:
+      set: "Rh 1116"
+
+  - id: common-type-2143
+    when:
+      field: model.type
+      equals: "2143"
+    then:
+      set: "Rh 2143"
+
+  - id: common-type-145
+    when:
+      field: model.type
+      equals: "145"
+    then:
+      set: "BR 145"
+
+  - id: common-type-86
+    when:
+      field: model.type
+      equals: "86"
+    then:
+      set: "BR 86"
+
+  - id: common-type-120
+    when:
+      field: model.type
+      equals: "120"
+    then:
+      set: "BR 120"
+
+  - id: common-type-39
+    when:
+      field: model.type
+      equals: "39"
+    then:
+      set: "BR 39"
+
+  - id: common-type-rh-1200
+    when:
+      field: model.type
+      equals: "Rh 1200"
+    then:
+      set: "Serie 1200"
+
+  - id: common-type-101
+    when:
+      field: model.type
+      equals: "101"
+    then:
+      set: "BR 101"
+
+  - id: common-type-serie-cc-40100
+    when:
+      field: model.type
+      equals: "Serie CC 40100"
+    then:
+      set: "CC 40100"
+
+  - id: common-type-reihe-1012
+    when:
+      field: model.type
+      equals: "Reihe 1012"
+    then:
+      set: "Rh 1012"
+
+  - id: common-type-p10
+    when:
+      field: model.type
+      equals: "P10"
+    then:
+      set: "P 10"
+
+  - id: common-type-serie-460
+    when:
+      field: model.type
+      equals: "Serie 460"
+    then:
+      set: "Re 460"
+
+  - id: common-type-reihe-1116
+    when:
+      field: model.type
+      equals: "Reihe 1116"
+    then:
+      set: "Rh 1116"
+
+  - id: common-type-485
+    when:
+      field: model.type
+      equals: "485"
+    then:
+      set: "Re 485"
+
+  - id: common-type-140
+    when:
+      field: model.type
+      equals: "140"
+    then:
+      set: "BR 140"
+
+  - id: common-type-638
+    when:
+      field: model.type
+      equals: "638"
+    then:
+      set: "Rh 638"
+
+  - id: common-type-211
+    when:
+      field: model.type
+      equals: "211"
+    then:
+      set: "BR 211"
+
+  - id: common-type-217
+    when:
+      field: model.type
+      equals: "217"
+    then:
+      set: "BR 217"
+
+  - id: common-type-2016
+    when:
+      field: model.type
+      equals: "2016"
+    then:
+      set: "Rh 2016"
+
+  - id: common-type-95
+    when:
+      field: model.type
+      equals: "95"
+    then:
+      set: "BR 95"
+
+  - id: common-type-103
+    when:
+      field: model.type
+      equals: "103"
+    then:
+      set: "BR 103"
+
+  - id: common-type-01
+    when:
+      field: model.type
+      equals: "01"
+    then:
+      set: "BR 01"
+
+  - id: common-type-234
+    when:
+      field: model.type
+      equals: "234"
+    then:
+      set: "BR 234"
+
+  - id: common-type-141
+    when:
+      field: model.type
+      equals: "141"
+    then:
+      set: "BR 141"
+
+  - id: common-type-151
+    when:
+      field: model.type
+      equals: "151"
+    then:
+      set: "BR 151"
+
+  - id: common-type-185
+    when:
+      field: model.type
+      equals: "185"
+    then:
+      set: "BR 185"
+
+  - id: common-type-10
+    when:
+      field: model.type
+      equals: "10"
+    then:
+      set: "BR 10"
+
+  - id: common-type-290
+    when:
+      field: model.type
+      equals: "290"
+    then:
+      set: "BR 290"
+
+  - id: common-type-086
+    when:
+      field: model.type
+      equals: "086"
+    then:
+      set: "BR 086"
+
+  - id: common-type-112
+    when:
+      field: model.type
+      equals: "112"
+    then:
+      set: "BR 112"
+
+  - id: common-type-1600
+    when:
+      field: model.type
+      equals: "1600"
+    then:
+      set: "Serie 1600"
+
+  - id: common-type-038
+    when:
+      field: model.type
+      equals: "038"
+    then:
+      set: "BR 038"
+
+  - id: common-type-6400
+    when:
+      field: model.type
+      equals: "6400"
+    then:
+      set: "Serie 6400"
+
+  - id: common-type-rbe-4-4
+    when:
+      field: model.type
+      equals: "Rbe 4/4"
+    then:
+      set: "RBe 4/4"
+
+  - id: common-type-br-s499-1
+    when:
+      field: model.type
+      equals: "BR S499.1"
+    then:
+      set: "BR S 499.1"
+
+  - id: common-type-desiro
+    when:
+      field: model.type
+      equals: '"Desiro"'
+    then:
+      set: "Desiro"
+
+  - id: common-type-serie-482
+    when:
+      field: model.type
+      equals: "Serie 482"
+    then:
+      set: "Re 482"
+
+  - id: common-type-reihe-460
+    when:
+      field: model.type
+      equals: "Reihe 460"
+    then:
+      set: "Re 460"
+
+  - id: common-type-reihe-1018
+    when:
+      field: model.type
+      equals: "Reihe 1018"
+    then:
+      set: "Rh 1018"
+
+  - id: common-type-serie-bb-12-000
+    when:
+      field: model.type
+      equals: "Serie BB 12 000"
+    then:
+      set: "BB 12000"
+
+  - id: common-type-023
+    when:
+      field: model.type
+      equals: "023"
+    then:
+      set: "BR 023"
+
+  - id: common-type-serie-bb-9200
+    when:
+      field: model.type
+      equals: "Serie BB 9200"
+    then:
+      set: "BB 9200"
+
+  - id: common-type-t3
+    when:
+      field: model.type
+      equals: "T3"
+    then:
+      set: "T 3"
+
+  - id: common-type-1099
+    when:
+      field: model.type
+      equals: "1099"
+    then:
+      set: "Rh 1099"
+
+  - id: common-type-br-485
+    when:
+      field: model.type
+      equals: "BR 485"
+    then:
+      set: "Re 485"
+
+  - id: common-type-rh-475
+    when:
+      field: model.type
+      equals: "Rh 475"
+    then:
+      set: "Re 475"
+
+  - id: common-type-rh-1700
+    when:
+      field: model.type
+      equals: "Rh 1700"
+    then:
+      set: "Serie 1700"
+
+  - id: common-type-reihe-2070
+    when:
+      field: model.type
+      equals: "Reihe 2070"
+    then:
+      set: "Rh 2070"
+
+  - id: common-type-reihe-1800
+    when:
+      field: model.type
+      equals: "Reihe 1800"
+    then:
+      set: "Serie 1800"
+
+  - id: common-type-serie-485
+    when:
+      field: model.type
+      equals: "Serie 485"
+    then:
+      set: "Re 485"
+
+  - id: common-type-bb-12-000
+    when:
+      field: model.type
+      equals: "BB 12 000"
+    then:
+      set: "BB 12000"
+
+  - id: common-type-br-e41
+    when:
+      field: model.type
+      equals: "BR E41"
+    then:
+      set: "BR E 41"
+
+  - id: common-type-reihe-5081
+    when:
+      field: model.type
+      equals: "Reihe 5081"
+    then:
+      set: "Rh 5081"
+
+  - id: common-type-reihe-1016
+    when:
+      field: model.type
+      equals: "Reihe 1016"
+    then:
+      set: "Rh 1016"
+
+  - id: common-type-reihe-1020
+    when:
+      field: model.type
+      equals: "Reihe 1020"
+    then:
+      set: "Rh 1020"
+
+  - id: common-type-gt-2-x-4-4
+    when:
+      field: model.type
+      equals: "Gt 2 x 4/4"
+    then:
+      set: "Gt 2x4/4"
+
+  - id: common-type-reihe-eg-2-x-2-2
+    when:
+      field: model.type
+      equals: "Reihe EG 2 x 2/2"
+    then:
+      set: "Reihe EG 2x2/2"
+
+  - id: common-type-serie-130tb
+    when:
+      field: model.type
+      equals: "Serie 130TB"
+    then:
+      set: "Serie 130 TB"
+
+  - id: common-type-reihe-4-4-ii
+    when:
+      field: model.type
+      equals: "Reihe 4/4 II"
+    then:
+      set: "Re 4/4 II"
+
+  - id: common-type-194
+    when:
+      field: model.type
+      equals: "194"
+    then:
+      set: "BR 194"
+
+  - id: common-type-2095
+    when:
+      field: model.type
+      equals: "2095"
+    then:
+      set: "Rh 2095"
+
+  - id: common-type-218
+    when:
+      field: model.type
+      equals: "218"
+    then:
+      set: "BR 218"
+
+  - id: common-type-335
+    when:
+      field: model.type
+      equals: "335"
+    then:
+      set: "BR 335"
+
+  - id: common-type-e18
+    when:
+      field: model.type
+      equals: "E18"
+    then:
+      set: "E 18"
+
+  - id: common-type-t669
+    when:
+      field: model.type
+      equals: "T669"
+    then:
+      set: "T 669"
+
+  - id: common-type-br-482
+    when:
+      field: model.type
+      equals: "BR 482"
+    then:
+      set: "Re 482"
+
+  - id: common-type-152
+    when:
+      field: model.type
+      equals: "152"
+    then:
+      set: "BR 152"
+
+  - id: common-type-br-e186
+    when:
+      field: model.type
+      equals: "BR E186"
+    then:
+      set: "BR E 186"
+
+  - id: common-type-141-r
+    when:
+      field: model.type
+      equals: "141.R"
+    then:
+      set: "141 R"
+
+  - id: common-type-e-483
+    when:
+      field: model.type
+      equals: "E 483"
+    then:
+      set: "E.483"
+
+  - id: common-type-reihe-638
+    when:
+      field: model.type
+      equals: "Reihe 638"
+    then:
+      set: "Rh 638"
+
+  - id: common-type-litt-141
+    when:
+      field: model.type
+      equals: "Litt. 141"
+    then:
+      set: "BR 141"
+
+  - id: common-type-p8
+    when:
+      field: model.type
+      equals: "P8"
+    then:
+      set: "P 8"
+
+  - id: common-type-serie-bb-12000
+    when:
+      field: model.type
+      equals: "Serie BB 12000"
+    then:
+      set: "BB 12000"
+
+  - id: common-type-br-e50
+    when:
+      field: model.type
+      equals: "BR E50"
+    then:
+      set: "BR E 50"
+
+  - id: common-type-reihe-rc3
+    when:
+      field: model.type
+      equals: "Reihe Rc3"
+    then:
+      set: "Reihe Rc 3"
+
+  - id: common-type-henschel-dhg-500
+    when:
+      field: model.type
+      equals: "Henschel DHG 500."
+    then:
+      set: "Henschel DHG 500"
+
+  - id: common-type-rh-620
+    when:
+      field: model.type
+      equals: "Rh 620"
+    then:
+      set: "Re 620"
+
+  - id: common-type-bauart-bb-9200
+    when:
+      field: model.type
+      equals: "Bauart BB 9200"
+    then:
+      set: "BB 9200"
+
+  - id: common-type-br-e10-3
+    when:
+      field: model.type
+      equals: "BR E10.3"
+    then:
+      set: "BR E 10.3"
+
+  - id: common-type-br-e10-12
+    when:
+      field: model.type
+      equals: "BR E10.12"
+    then:
+      set: "BR E 10.12"
+
+  - id: common-type-re-4-4ii
+    when:
+      field: model.type
+      equals: "Re 4/4II"
+    then:
+      set: "Re 4/4 II"
+
+  - id: common-type-br-1016
+    when:
+      field: model.type
+      equals: "BR 1016"
+    then:
+      set: "Rh 1016"
+
+  - id: common-type-gt-2x-4-4
+    when:
+      field: model.type
+      equals: "Gt 2x 4/4"
+    then:
+      set: "Gt 2x4/4"
+
+  - id: common-type-reihe-475
+    when:
+      field: model.type
+      equals: "Reihe 475"
+    then:
+      set: "Re 475"
+
+  - id: common-type-reihe-dm3
+    when:
+      field: model.type
+      equals: "Reihe Dm3"
+    then:
+      set: "Reihe Dm 3"
+
+  - id: common-type-reihe-6400
+    when:
+      field: model.type
+      equals: "Reihe 6400"
+    then:
+      set: "Serie 6400"
+
+  - id: common-type-reihe-1043
+    when:
+      field: model.type
+      equals: "Reihe 1043"
+    then:
+      set: "Rh 1043"
+
+  - id: common-type-br-e44
+    when:
+      field: model.type
+      equals: "BR E44"
+    then:
+      set: "BR E 44"
+
+  - id: common-type-br-1020
+    when:
+      field: model.type
+      equals: "BR 1020"
+    then:
+      set: "Rh 1020"
+
+  - id: common-type-reihe-243
+    when:
+      field: model.type
+      equals: "Reihe 243"
+    then:
+      set: "BR 243"
+
+  - id: common-type-gg-1
+    when:
+      field: model.type
+      equals: "GG 1"
+    then:
+      set: "GG-1"
+
+  - id: common-type-rh-460
+    when:
+      field: model.type
+      equals: "Rh 460"
+    then:
+      set: "Re 460"
+
+  - id: common-type-serie-465
+    when:
+      field: model.type
+      equals: "Serie 465"
+    then:
+      set: "Re 465"
+
+  - id: common-type-br-e03
+    when:
+      field: model.type
+      equals: "BR E03"
+    then:
+      set: "BR E 03"
+
+  - id: common-type-reihe-1293
+    when:
+      field: model.type
+      equals: "Reihe 1293"
+    then:
+      set: "Rh 1293"
+
+  - id: common-type-my-1100
+    when:
+      field: model.type
+      equals: "MY 1100"
+    then:
+      set: "My 1100"
+
+  - id: common-type-rh-482
+    when:
+      field: model.type
+      equals: "Rh 482"
+    then:
+      set: "Re 482"
+
+  - id: common-type-06
+    when:
+      field: model.type
+      equals: "06"
+    then:
+      set: "BR 06"
+
+  - id: common-type-reihe-2048
+    when:
+      field: model.type
+      equals: "Reihe 2048"
+    then:
+      set: "Rh 2048"
+
+  - id: common-type-es64u2
+    when:
+      field: model.type
+      equals: "ES64U2"
+    then:
+      set: "ES 64 U2"
