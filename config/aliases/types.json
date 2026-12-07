@@ -1,26 +1,98 @@
 {
   "schemaVersion": "1.0.0",
   "aliases": {
+    "030-DB": [
+      "Serie 030-DB"
+    ],
+    "040 D EST": [
+      "Serie 040 D EST"
+    ],
+    "040D Est": [
+      "Serie 040D Est"
+    ],
+    "050 TA": [
+      "Serie 050 TA",
+      "Serie 050 TA (ex Baureihe 94"
+    ],
+    "13 EST": [
+      "Schnellzug-Dampflokomotive Serie 13 EST",
+      "Serie 13 EST"
+    ],
+    "130 TB": [
+      "Serie 130 TB",
+      "Serie 130TB"
+    ],
     "141 R": [
       "141.R"
+    ],
+    "150 X": [
+      "Serie 150 X"
+    ],
+    "150 Z": [
+      "Serie 150 Z",
+      "Serie 150 Z (ex Baureihe 50)"
+    ],
+    "185-CL 009, Nr": [
+      "185-CL 009, Nr."
+    ],
+    "2 x Diesellokomotive": [
+      "2 x Diesellokomotive."
+    ],
+    "230 F": [
+      "Serie 230 F"
+    ],
+    "232 TC": [
+      "Serie 232 TC"
+    ],
+    "241-A": [
+      "Serie 241-A"
+    ],
+    "251-290": [
+      "Reihe 251 bis 290"
+    ],
+    "63a": [
+      "Reihe 63a",
+      "Reihe 63a (ex Baureihe 52)"
+    ],
+    "Ae 8/14": [
+      "Doppel-Elektrolokomotive Serie Ae 8/14"
+    ],
+    "Am 840": [
+      "Serie Am 840"
+    ],
+    "Am 842": [
+      "Serie Am 842"
+    ],
+    "B VI": [
+      "Reihe B VI"
     ],
     "BB 12000": [
       "BB 12 000",
       "Serie BB 12 000",
       "Serie BB 12000"
     ],
+    "BB 26000": [
+      "Serie 26 000",
+      "Serie 26000"
+    ],
+    "BB 422 200": [
+      "Serie BB 422 200"
+    ],
     "BB 9200": [
       "Bauart BB 9200",
       "Serie BB 9200"
     ],
     "BR 01": [
-      "01"
+      "01",
+      "BR 01 150",
+      "BR 01 202"
     ],
     "BR 023": [
       "023"
     ],
     "BR 038": [
-      "038"
+      "038",
+      "BR 038 (38"
     ],
     "BR 06": [
       "06"
@@ -28,14 +100,24 @@
     "BR 086": [
       "086"
     ],
+    "BR 094": [
+      "BR 094 (frühere BR 94"
+    ],
     "BR 10": [
-      "10"
+      "10",
+      "Schnellzug-Dampflokomotive BR 10"
     ],
     "BR 101": [
       "101"
     ],
     "BR 103": [
       "103"
+    ],
+    "BR 106.2": [
+      "106.2"
+    ],
+    "BR 108": [
+      "108"
     ],
     "BR 112": [
       "112"
@@ -59,11 +141,21 @@
     "BR 152": [
       "152"
     ],
+    "BR 155": [
+      "155"
+    ],
     "BR 185": [
       "185"
     ],
+    "BR 186": [
+      "186"
+    ],
+    "BR 189": [
+      "189"
+    ],
     "BR 193": [
-      "193"
+      "193",
+      "BR 3193"
     ],
     "BR 194": [
       "194"
@@ -77,6 +169,9 @@
     "BR 218": [
       "218"
     ],
+    "BR 232": [
+      "232"
+    ],
     "BR 234": [
       "234"
     ],
@@ -89,11 +184,23 @@
     "BR 335": [
       "335"
     ],
+    "BR 37": [
+      "BR 37 (ehem. BR 24)"
+    ],
     "BR 38": [
       "38"
     ],
     "BR 39": [
       "39"
+    ],
+    "BR 429": [
+      "429"
+    ],
+    "BR 515": [
+      "515"
+    ],
+    "BR 73": [
+      "BR 73 (ehemalige D XII)"
     ],
     "BR 86": [
       "86"
@@ -116,63 +223,306 @@
     "BR E 41": [
       "BR E41"
     ],
+    "BR E 410": [
+      "BR E410"
+    ],
     "BR E 44": [
       "BR E44"
+    ],
+    "BR E 44 W": [
+      "BR E44 W"
     ],
     "BR E 50": [
       "BR E50"
     ],
-    "BR S 499.1": [
-      "BR S499.1"
+    "BR T 18": [
+      "BR T18"
+    ],
+    "BR V 140": [
+      "BR V 140 001"
+    ],
+    "BST Diesel-Triebzug": [
+      "BST Diesel-Triebzug."
+    ],
+    "Be 6/8 II": [
+      "Serie Be 6/8 II"
+    ],
+    "C": [
+      "Reihe C"
+    ],
+    "C 5/6": [
+      "Serie C 5/6"
     ],
     "CC 40100": [
       "Serie CC 40100"
     ],
+    "CC 65000": [
+      "Serie CC 65000"
+    ],
+    "Ce 6/8 I": [
+      "Serie Ce 6/8 I"
+    ],
+    "Ce 6/8 II": [
+      "Serie Ce 6/8 II"
+    ],
+    "D XII": [
+      "Reihe D XII",
+      "Tenderlokomotive Gattung D XII"
+    ],
+    "Da": [
+      "Reihe Da"
+    ],
+    "Dampfspeicherlokomotive": [
+      "Dampfspeicherlokomotive."
+    ],
+    "De 6/6": [
+      "Serie De 6/6"
+    ],
     "Desiro": [
       "\"Desiro\""
+    ],
+    "Diesel-Gliedertriebzug": [
+      "Diesel-Gliedertriebzug."
+    ],
+    "Diesel-Triebzug": [
+      "Diesel-Triebzug ."
+    ],
+    "Diesellok-Doppeleinheit": [
+      "Diesellok-Doppeleinheit."
+    ],
+    "Dm": [
+      "Reihe Dm"
+    ],
+    "Dm 3": [
+      "Dm3",
+      "Reihe Dm 3",
+      "Reihe Dm3"
     ],
     "E 18": [
       "E18"
     ],
+    "E-Lok Doppeltraktion": [
+      "E-Lok Doppeltraktion ."
+    ],
+    "E-Lok Doppeltraktion gealtert": [
+      "E-Lok Doppeltraktion gealtert."
+    ],
     "E.483": [
-      "E 483"
+      "E 483",
+      "Rh 483"
+    ],
+    "E.494": [
+      "Reihe 494",
+      "Rh 494"
+    ],
+    "EB 3200": [
+      "BR EB 3200"
+    ],
+    "EG 2x2/2": [
+      "Reihe EG 2 x 2/2",
+      "Reihe EG 2x2/2"
+    ],
+    "ER 20": [
+      "BR ER 20"
+    ],
+    "ES 64 F4": [
+      "BR ES 64 F4"
     ],
     "ES 64 U2": [
       "ES64U2"
     ],
+    "ET 91": [
+      "BR ET 91"
+    ],
+    "Eb 3/5": [
+      "Tender-Dampflokomotive Serie Eb 3/5"
+    ],
+    "El 10": [
+      "Reihe El 10"
+    ],
+    "El 12": [
+      "Reihe El 12"
+    ],
+    "El 18": [
+      "Reihe EL 18"
+    ],
+    "Fc 2x3/4": [
+      "Serie Fc 2x3/4"
+    ],
+    "G": [
+      "Bauart G"
+    ],
+    "G 10": [
+      "Gattung G 10"
+    ],
+    "G 12": [
+      "Güterzug-Dampflokomotive Gattung G 12"
+    ],
+    "G 5/5": [
+      "Gattung G 5/5"
+    ],
+    "G 8": [
+      "Reihe G 8"
+    ],
     "GG-1": [
-      "GG 1"
+      "GG 1",
+      "Type GG-1"
+    ],
+    "Gruppo 213": [
+      "Gruppe 213"
+    ],
+    "Gruppo 460": [
+      "Gruppe 460"
+    ],
+    "Gruppo 675": [
+      "Gruppe 675"
     ],
     "Gt 2x4/4": [
       "Gt 2 x 4/4",
-      "Gt 2x 4/4"
+      "Gt 2x 4/4",
+      "Reihe Gt 2 x 4/4",
+      "Reihe Gt 2x4/4 (spätere Baureihe 96)"
+    ],
+    "Gütertriebwagen": [
+      "Gütertriebwagen."
+    ],
+    "Güterzug-Dampflokomotive mit Kabinentender": [
+      "Güterzug-Dampflokomotive mit Kabinentender."
     ],
     "Henschel DHG 500": [
       "Henschel DHG 500."
     ],
-    "My 1100": [
-      "MY 1100"
+    "Henschel DHG 700 C": [
+      "Henschel DHG 700 C."
+    ],
+    "Hochgeschwindigkeitszug": [
+      "Hochgeschwindigkeitszug."
+    ],
+    "Hochgeschwindigkeitszug InterCityExpress": [
+      "Hochgeschwindigkeitszug InterCityExpress."
+    ],
+    "Hochleistungs-Elektrolokomotive": [
+      "Hochleistungs-Elektrolokomotive."
+    ],
+    "ICM-1": [
+      "BR ICM-1"
+    ],
+    "IV h": [
+      "IVh",
+      "Serie IV h"
+    ],
+    "K": [
+      "Reihe K",
+      "Serie K"
+    ],
+    "Kittel CidT": [
+      "Dampftriebwagen Bauart Kittel CidT"
+    ],
+    "Kittel DT8": [
+      "Bauart Kittel DT8"
+    ],
+    "Köf II": [
+      "BR Köf II",
+      "Kleinlokomotive Bauart Köf II, zugelassen bei",
+      "Kleinlokomotive Bauart Köf II."
+    ],
+    "Köf III": [
+      "BR Köf III"
+    ],
+    "Lok Nr": [
+      "Lok Nr."
+    ],
+    "Länderbahn-Bauarten": [
+      "Länderbahn-Bauarten."
+    ],
+    "M 152.0": [
+      "Rh M 152.0"
+    ],
+    "M61": [
+      "Reihe M 61"
+    ],
+    "ML 2200 ´C´C": [
+      "ML 2200 ´C´C."
+    ],
+    "MV 1134": [
+      "Reihe MV 1134"
+    ],
+    "MY 1100": [
+      "My 1100",
+      "Reihe MY 1100"
+    ],
+    "MZ": [
+      "Reihe MZ"
+    ],
+    "N": [
+      "Reihe N"
+    ],
+    "No": [
+      "No."
+    ],
+    "Nr": [
+      "Nr."
     ],
     "P 10": [
       "P10"
     ],
     "P 8": [
+      "Gattung P8",
       "P8"
+    ],
+    "Personenwagen 2.Kl": [
+      "Personenwagen 2.Kl."
+    ],
+    "Pt 2/3": [
+      "Gattung Pt 2/3"
+    ],
+    "PtL 2/2": [
+      "Gattung PtL 2/2"
+    ],
+    "RAe TEE II": [
+      "Serie RAe TEE II"
+    ],
+    "RAm TEE": [
+      "Dieseltriebzug RAm TEE"
     ],
     "RBe 4/4": [
       "Rbe 4/4"
     ],
+    "Rangierlokomotive Nr": [
+      "Rangierlokomotive Nr."
+    ],
+    "Rangiertraktor No": [
+      "Rangiertraktor No."
+    ],
+    "Rc 2": [
+      "Reihe Rc 2"
+    ],
+    "Rc 3": [
+      "Rc3",
+      "Reihe Rc 3",
+      "Reihe Rc3"
+    ],
     "Re 4/4 II": [
+      "Re 4/4 II (420)",
+      "Re 4/4 II (Serie 420)",
       "Re 4/4II",
-      "Reihe 4/4 II"
+      "Reihe 4/4 II",
+      "Serie Re 4/4 II"
+    ],
+    "Re 4/4 IV": [
+      "Serie Re 4/4 IV"
     ],
     "Re 460": [
       "Reihe 460",
       "Rh 460",
-      "Serie 460"
+      "Serie 460",
+      "Serie Re 460"
     ],
     "Re 465": [
       "Serie 465"
+    ],
+    "Re 474": [
+      "Serie 474"
     ],
     "Re 475": [
       "Reihe 475",
@@ -188,17 +538,11 @@
       "BR 485",
       "Serie 485"
     ],
+    "Re 6/6": [
+      "Serie Re 6/6"
+    ],
     "Re 620": [
       "Rh 620"
-    ],
-    "Reihe Dm 3": [
-      "Reihe Dm3"
-    ],
-    "Reihe EG 2x2/2": [
-      "Reihe EG 2 x 2/2"
-    ],
-    "Reihe Rc 3": [
-      "Reihe Rc3"
     ],
     "Rh 1012": [
       "Reihe 1012"
@@ -210,8 +554,12 @@
     "Rh 1018": [
       "Reihe 1018"
     ],
+    "Rh 1018.0": [
+      "Reihe 1018.0"
+    ],
     "Rh 1020": [
       "BR 1020",
+      "BR 1020 (ex E 94)",
       "Reihe 1020"
     ],
     "Rh 1043": [
@@ -224,11 +572,24 @@
       "1116",
       "Reihe 1116"
     ],
+    "Rh 1144": [
+      "Rh 1144 „Valousek-Edition“"
+    ],
+    "Rh 1189": [
+      "Reihe 1189"
+    ],
+    "Rh 12": [
+      "Reihe 12"
+    ],
+    "Rh 1216": [
+      "1216"
+    ],
     "Rh 1293": [
       "Reihe 1293"
     ],
     "Rh 2016": [
-      "2016"
+      "2016",
+      "Reihe 2016"
     ],
     "Rh 2048": [
       "Reihe 2048"
@@ -242,12 +603,88 @@
     "Rh 2143": [
       "2143"
     ],
+    "Rh 50": [
+      "50"
+    ],
     "Rh 5081": [
       "Reihe 5081"
+    ],
+    "Rh 56.34-35": [
+      "BR 56.34-35"
     ],
     "Rh 638": [
       "638",
       "Reihe 638"
+    ],
+    "Rh 674": [
+      "Reihe 674"
+    ],
+    "Rh 688": [
+      "BR 688"
+    ],
+    "Rh 693": [
+      "BR 693"
+    ],
+    "Rh 694": [
+      "BR 694"
+    ],
+    "Rh 77": [
+      "77"
+    ],
+    "Rh 85": [
+      "85"
+    ],
+    "Rh 98": [
+      "Reihe 98"
+    ],
+    "Rm": [
+      "Reihe Rm"
+    ],
+    "S 2/6": [
+      "Schnellzug-Dampflokomotive S 2/6"
+    ],
+    "S 489.0": [
+      "Rh S 489.0"
+    ],
+    "S 499.02": [
+      "BR S499.02"
+    ],
+    "S 499.1": [
+      "BR S 499.1",
+      "BR S499.1"
+    ],
+    "SVT 04": [
+      "BR SVT 04"
+    ],
+    "Schienenbus mit Beiwagen und Steuerwagen": [
+      "Schienenbus mit Beiwagen und Steuerwagen."
+    ],
+    "Schienenbus mit Steuerwagen": [
+      "Schienenbus mit Steuerwagen."
+    ],
+    "Schienenbus mit Steuerwagen Baureihe 798": [
+      "Schienenbus mit Steuerwagen Baureihe 798 und 998"
+    ],
+    "Schienenzeppelin": [
+      "Schienenzeppelin."
+    ],
+    "Schneepflug": [
+      "Schneepflug."
+    ],
+    "Schnellzug-Dampflokomotive mit Schlepptender": [
+      "Schnellzug-Dampflokomotive mit Schlepptender."
+    ],
+    "Schwere Diesellokomotive": [
+      "Schwere Diesellokomotive ."
+    ],
+    "Serie 1000": [
+      "Rh 1000"
+    ],
+    "Serie 1008": [
+      "1008"
+    ],
+    "Serie 102": [
+      "102"
     ],
     "Serie 1100": [
       "Rh 1100"
@@ -255,11 +692,9 @@
     "Serie 1200": [
       "Rh 1200"
     ],
-    "Serie 130 TB": [
-      "Serie 130TB"
-    ],
     "Serie 1600": [
-      "1600"
+      "1600",
+      "Reihe 1600"
     ],
     "Serie 1700": [
       "Rh 1700"
@@ -267,15 +702,127 @@
     "Serie 1800": [
       "Reihe 1800"
     ],
+    "Serie 2000": [
+      "Rh 2000"
+    ],
+    "Serie 2200": [
+      "2200 Strukton",
+      "Rh 2200"
+    ],
+    "Serie 23": [
+      "23"
+    ],
+    "Serie 2400": [
+      "2400"
+    ],
+    "Serie 26": [
+      "Serie 26 (ex Baureihe 52)"
+    ],
+    "Serie 265": [
+      "265"
+    ],
+    "Serie 4600": [
+      "Serie 4600 (ex Baureihe 55)"
+    ],
+    "Serie 4900": [
+      "Serie 4900 (ex Baureihe 50)"
+    ],
+    "Serie 500": [
+      "Rh 500"
+    ],
+    "Serie 5519": [
+      "Reihe 5519"
+    ],
+    "Serie 5600": [
+      "Serie 5600 (ex Baureihe 52)"
+    ],
+    "Serie 6004": [
+      "6004"
+    ],
     "Serie 6400": [
       "6400",
       "Reihe 6400"
     ],
+    "Serie 75": [
+      "Rh 75"
+    ],
+    "Serie 98": [
+      "Serie 98 (ex Baureihe 94"
+    ],
+    "Shay": [
+      "US-Getriebe-Dampflokomotive Bauart Shay"
+    ],
+    "T 12": [
+      "Gattung T12"
+    ],
+    "T 16.1": [
+      "Gattung T 16.1"
+    ],
+    "T 18": [
+      "Reihe T 18"
+    ],
     "T 3": [
+      "Gattung T 3",
       "T3"
+    ],
+    "T 435": [
+      "BR T 435",
+      "T435"
+    ],
+    "T 478.2": [
+      "Rh T 478.2"
+    ],
+    "T 478.3": [
+      "Rh T 478.3"
     ],
     "T 669": [
       "T669"
+    ],
+    "T 679.1": [
+      "T679.1"
+    ],
+    "T44": [
+      "Reihe T44"
+    ],
+    "TVT": [
+      "Turmtriebwagen TVT"
+    ],
+    "Triebwagen-Zug": [
+      "Triebwagen-Zug ."
+    ],
+    "Ub": [
+      "Reihe Ub"
+    ],
+    "Ue": [
+      "Elektro-Rangierlokomotive Reihe Ue",
+      "Reihe Ue"
+    ],
+    "V 43": [
+      "BR V 43"
+    ],
+    "V60 608 Max Bögl": [
+      "V60 608 Max Bögl."
+    ],
+    "VT 08": [
+      "BR VT 08"
+    ],
+    "VT 10": [
+      "BR VT 10"
+    ],
+    "VT 89": [
+      "BR VT 89"
+    ],
+    "VT 95.9": [
+      "Schienenbus VT 95.9 mit Einachs-Anhänger VB 141.2"
+    ],
+    "Xo2 13": [
+      "Xo2 13 (vormals Xod1 13)"
+    ],
+    "mit Schneeräumer": [
+      "mit Schneeräumer."
+    ],
+    "zur Doppeltraktion": [
+      "zur Doppeltraktion."
     ]
   }
 }
